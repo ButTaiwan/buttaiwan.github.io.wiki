@@ -1,1 +1,12 @@
-Welcome to the ButTaiwan.github.io wiki!
+# 漢字字型基礎資料
+
+這個Wiki打算整理與漢字字型技術相關之各種資料。
+包含OpenType規格、Unicode與漢字有關的層面、中文排版需求的實作面等等。
+
+## 捷徑
+
+[[OpenType規格]]
+
+## 募集編輯群
+
+若有興趣加入編輯群，請在 Issues 裡聯絡！
