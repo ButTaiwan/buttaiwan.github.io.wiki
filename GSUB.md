@@ -13,7 +13,10 @@ GSUB表處理字符的替換，最常用來建立歐文連字。
 |[ccmp](http://www.microsoft.com/typography/otspec/features_ae.htm#ccmp)|字符組合與拆解|4, 2|強制性套用|
 |[liga](http://www.microsoft.com/typography/otspec/features_ko.htm#liga)|連字|4|預設開啟但可關閉的連字|
 |[dlig](http://www.microsoft.com/typography/otspec/features_ae.htm#dlig)|任意連字|4|預設不開啟，使用者選用的連字|
-|[tnum](http://www.microsoft.com/typography/otspec/features_pt.htm#tnum)|等寬表格數字|1||
+|[hlig](http://www.microsoft.com/typography/otspec/features_fj.htm#hlig)|歷史上的連字|4|
+|[rlig](http://www.microsoft.com/typography/otspec/features_pt.htm#rlig)|強制連字|4|強制套用，阿拉伯文為主|
+|[tnum](http://www.microsoft.com/typography/otspec/features_pt.htm#tnum)|等寬表格數字|1|
+|[pnum](http://www.microsoft.com/typography/otspec/features_pt.htm#pnum)|比例寬數字|1|
 |[onum](http://www.microsoft.com/typography/otspec/features_ko.htm#onum)|老式數字|1|
 |[lnum](http://www.microsoft.com/typography/otspec/features_ko.htm#lnum)|等高數字|1|
 |[afrc](http://www.microsoft.com/typography/otspec/features_ae.htm#afrc)|預組的分數字|4|如1/2切換成½|
@@ -21,9 +24,9 @@ GSUB表處理字符的替換，最常用來建立歐文連字。
 |[dnom](http://www.microsoft.com/typography/otspec/features_ae.htm#dnom)|分母|1|與frac併用|
 |[numr](http://www.microsoft.com/typography/otspec/features_ko.htm#numr)|分子|1|與frac併用|
 |[zero](http://www.microsoft.com/typography/otspec/features_uz.htm#zero)|帶有斜線的數字零|1|
-|[sinf](http://www.microsoft.com/typography/otspec/features_pt.htm#sinf)|下標用數字|1|
-|[sups](http://www.microsoft.com/typography/otspec/features_pt.htm#sups)|上標用數字|1|
-|[subs](http://www.microsoft.com/typography/otspec/features_pt.htm#subs)|下標用字母|1|
+|[sups](http://www.microsoft.com/typography/otspec/features_pt.htm#sups)|上標用字符|1|
+|[subs](http://www.microsoft.com/typography/otspec/features_pt.htm#subs)|下標用字符|1|
+|[sinf](http://www.microsoft.com/typography/otspec/features_pt.htm#sinf)|科學用途下標字符|1|
 |[ordn](http://www.microsoft.com/typography/otspec/features_ko.htm#ordn)|上標序數|1|
 |[fwid](http://www.microsoft.com/typography/otspec/features_fj.htm#fwid)|等寬全形字符|1|
 |[hwid](http://www.microsoft.com/typography/otspec/features_fj.htm#hwid)|等寬半形字符|1|
@@ -36,8 +39,11 @@ GSUB表處理字符的替換，最常用來建立歐文連字。
 |[titl](http://www.microsoft.com/typography/otspec/features_pt.htm#titl)|標題用字符|1|
 |[smcp](http://www.microsoft.com/typography/otspec/features_pt.htm#smcp)|小字大寫|1|
 |[aalt](http://www.microsoft.com/typography/otspec/features_ae.htm#aalt)|所有異體字|3, 7|
+|[salt](http://www.microsoft.com/typography/otspec/features_pt.htm#salt)|預設異體字|1|通常建議等於ss01|
 |[ss01](http://www.microsoft.com/typography/otspec/features_pt.htm#ssxx)-ss20|樣式集|1|
-|[calt](http://www.microsoft.com/typography/otspec/features_ae.htm#calt)|隨前後關係變化造型的字符|6→6→…→4|
+|[cv01](http://www.microsoft.com/typography/otspec/features_ae.htm#cvxx)-cv99|異體字集|1|
+|[case](http://www.microsoft.com/typography/otspec/features_ae.htm#case)|大寫替換字符|6|例如大寫用的連字號等|
+|[calt](http://www.microsoft.com/typography/otspec/features_ae.htm#calt)|隨前後關係變化造型的字符|6|
 |[vert](http://www.microsoft.com/typography/otspec/features_uz.htm#vert)|直排用全形字符|1|[[直排]]|
 |[vrt2](http://www.microsoft.com/typography/otspec/features_uz.htm#vrt2)|直排用旋轉字符|1|[[直排]]|
 |[trad](http://www.microsoft.com/typography/otspec/features_pt.htm#trad)|繁體字 或 日文舊字體|1, 3|
