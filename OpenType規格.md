@@ -35,3 +35,4 @@ OpenType規格定義有以下標準表格（不含emoji部份）。 ※符號表
 - 本頁以[漢字データベースプロジェクト的OpenType規格頁面](http://kanji-database.sourceforge.net/fonts/opentype.html)為基礎，加以翻譯而增修。
 - Microsoft的OpenType規格書 https://www.microsoft.com/typography/otspec/otff.htm
 - Apple的TrueType規格書 https://developer.apple.com/fonts//TrueType-Reference-Manual/RM06/Chap6.html
+- AFDKO features語法規格書 http://www.adobe.com/devnet/opentype/afdko/topic_feature_file_syntax.html
