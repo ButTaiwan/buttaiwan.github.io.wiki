@@ -10,8 +10,9 @@ OpenType規格定義有以下標準表格（不含emoji部份）。 ※符號表
 
 | 表格類型             | 通用                   | CFF形式   | TrueType形式 
 |----------------------|------------------------|-----------|-----------
-|表頭                  |[[head]]※               |           |
-|描述資料              |[[name]]※, [[post]]※, [[OS/2]]※, [[maxp]]※
+|表頭                  |[[head]]※
+|描述資料              |[[name]]※, [[post]]※, [[OS/2]]※
+|記憶體管理資料        |[[maxp]]※
 |方塊字基線調整        |[[BASE]]                |
 |對應表（字碼→字符）   |[[cmap]]※               |           |[[loca]]
 |字符（外框）          |                        |[[CFF]], [[CFF2]]  |[[glyf]]
@@ -22,9 +23,10 @@ OpenType規格定義有以下標準表格（不含emoji部份）。 ※符號表
 |反鋸齒顯示行為        |                        |           |[[gasp]], [[LTSH]]
 |字符（點陣）          |[[EBDT]], [[EBSC]]      |
 |對應表（點陣）        |[[EBLC]]                |
-|- 彩色字符（Google）      |[[COLR]], [[CPAL]] [[CBDT]], [[CBLC]]
-|- 彩色字符（Apple）      |[[sbix]]
-|- 彩色字符（Mozilla, Adobe）|[[SVG]]
+|- 彩色字符（Google）  |[[CBDT]], [[CBLC]]
+|- 彩色字符（Apple）   |[[sbix]]
+|- 彩色字符（Microsoft）|[[COLR]], [[CPAL]]
+|- 彩色字符（Mozilla, Adobe）|[[SVG]], [[CPAL]]
 |# 樣式定義（可變字型）  |[[STAT]]
 |# 外框變量（可變字型）  |[[avar]], [[fvar]]      |           |[[cvar]], [[gvar]]
 |# 度量變量（可變字型）  |[[MVAR]], [[HVAR]], [[VVAR]]
